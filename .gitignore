@@ -1,0 +1,15 @@
+# Vivado temporary files and project outputs
+Vivado_Project/
+*.jou
+*.log
+*.pb
+*.str
+*.xpr.bak
+.Xil/
+
+# Simulation run binaries
+hgh_cordic_tb
+temp_cordic_output.txt
+temp_doc.txt
+verify_cordic.py
+sim_rtl.py
